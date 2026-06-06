@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header">
+                    <h3>Mi Perfil</h3>
+                </div>
+                <div class="card-body">
+                    <p><strong>Nombre:</strong> {{ user.nombre }}</p>
+                    <p><strong>Email:</strong> {{ user.email }}</p>
+                    <p><strong>ID:</strong> {{ user.id }}</p>
+                    <a href="{{ url_for('bp_core.index') }}" class="btn btn-primary">Volver al inicio</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
